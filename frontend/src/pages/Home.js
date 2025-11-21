@@ -27,16 +27,12 @@ const Home = () => {
       <section className="hero-split" data-testid="hero-section">
         {/* Left Side - White with Illustration */}
         <div className="hero-left" data-testid="hero-left">
-          <h1 className="hero-tagline" data-testid="hero-tagline">BURGERS FRIES SHAKES</h1>
           <div className="hero-illustration" data-testid="hero-illustration">
-            <div className="brand-text-graphic">
-              <span className="craft-text">CRAFT</span>
-              <span className="burger-text">BURGER</span>
-            </div>
-            {/* Using a cow emoji as placeholder - in production would use actual illustration */}
-            <div className="cow-illustration">
-              <span role="img" aria-label="cow">🐮</span>
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_artisan-burgers/artifacts/3y6pnr75_craver%20corner.jpg" 
+              alt="Craft Burger Illustration"
+              className="hero-left-image"
+            />
           </div>
         </div>
 
