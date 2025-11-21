@@ -1,5 +1,6 @@
 /* Icon Font */
 @import url('https://cdn.jsdelivr.net/npm/dripicons@2.0.0/webfont/webfont.css');
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&family=Source+Sans+Pro:wght@300;400;600;700&display=swap');
 
 /* General Styles */
 .home-page {
@@ -23,26 +24,181 @@
   z-index: 1;
 }
 
-/* Hero Section */
-.hero-section {
+/* Navigation Bar */
+.navbar {
+  background: #fff;
+  padding: 15px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo img {
+  height: 50px;
+  width: auto;
+}
+
+.nav-logo .logo-text {
+  font-family: 'Titan One', cursive;
+  font-size: 24px;
+  color: #333;
+  background: linear-gradient(45deg, #ff6b9d, #c239b3, #7b64ff, #5fcde4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff6b9d;
+}
+
+/* Hero Split Section */
+.hero-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 90vh;
+}
+
+.hero-left {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 40px;
+  position: relative;
+}
+
+.hero-tagline {
+  font-family: 'Titan One', cursive;
+  font-size: 48px;
+  color: #000;
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.hero-illustration {
+  position: relative;
+  text-align: center;
+}
+
+.brand-text-graphic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.craft-text,
+.burger-text {
+  font-family: 'Titan One', cursive;
+  font-size: 72px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, 
+    #ff6b9d 0%, 
+    #c239b3 25%, 
+    #7b64ff 50%, 
+    #5fcde4 75%,
+    #ff6b9d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: block;
+  line-height: 1;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.burger-text {
+  margin-top: -10px;
+}
+
+.cow-illustration {
+  font-size: 180px;
+  margin-top: 20px;
+  filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.2));
+}
+
+.hero-right {
+  background: #fff302;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+.hero-headline {
+  font-family: 'Titan One', cursive;
+  font-size: 56px;
+  color: #000;
+  text-align: center;
+  margin-bottom: 40px;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.btn-order-hero {
+  background: transparent;
+  border: 3px solid #000;
+  color: #000;
+  padding: 18px 60px;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.btn-order-hero:hover {
+  background: #000;
+  color: #fff302;
+}
+
+/* Welcome Section with Cards */
+.welcome-section {
   position: relative;
   padding: 100px 0;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
 }
 
-.hero-header {
+.welcome-header {
   text-align: center;
   margin-bottom: 60px;
   position: relative;
   z-index: 2;
 }
 
-.hero-subtitle {
+.welcome-subtitle {
   font-family: 'Source Sans Pro', sans-serif;
   font-size: 16px;
   font-weight: 400;
@@ -51,7 +207,7 @@
   text-transform: capitalize;
 }
 
-.hero-title {
+.welcome-title {
   font-family: 'Titan One', cursive;
   font-size: 60px;
   color: #fff;
@@ -362,6 +518,27 @@
 
 /* Responsive */
 @media (max-width: 992px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-tagline {
+    font-size: 36px;
+  }
+  
+  .craft-text,
+  .burger-text {
+    font-size: 52px;
+  }
+  
+  .cow-illustration {
+    font-size: 120px;
+  }
+  
+  .hero-headline {
+    font-size: 42px;
+  }
+  
   .icon-boxes-row {
     grid-template-columns: 1fr;
     max-width: 500px;
@@ -375,17 +552,21 @@
     grid-template-columns: repeat(2, 1fr);
   }
   
-  .hero-title {
+  .welcome-title {
     font-size: 48px;
   }
 }
 
 @media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  
   .footer-content {
     grid-template-columns: 1fr;
   }
   
-  .hero-title {
+  .welcome-title {
     font-size: 40px;
   }
   

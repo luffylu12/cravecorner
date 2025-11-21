@@ -4,19 +4,64 @@ import "../styles/home.css";
 const Home = () => {
   return (
     <div className="home-page">
-      {/* Hero Section with 3 Cards */}
+      {/* Navigation Bar */}
+      <nav className="navbar" data-testid="navbar">
+        <div className="nav-container">
+          <div className="nav-logo" data-testid="nav-logo">
+            <img src="https://craftburgerboro.com/assets/logo.png" alt="Craft Burger" onError={(e) => {
+              e.target.style.display = 'none';
+              e.target.parentElement.innerHTML = '<span class="logo-text">CRAFT BURGER</span>';
+            }} />
+          </div>
+          <div className="nav-links" data-testid="nav-links">
+            <a href="#order" data-testid="nav-order">Order Now</a>
+            <a href="#about" data-testid="nav-about">ABOUT</a>
+            <a href="#reorder" data-testid="nav-reorder">Reorder</a>
+            <a href="#reviews" data-testid="nav-reviews">Reviews</a>
+            <a href="#more" data-testid="nav-more">More</a>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section - Split Screen */}
+      <section className="hero-split" data-testid="hero-section">
+        {/* Left Side - White with Illustration */}
+        <div className="hero-left" data-testid="hero-left">
+          <h1 className="hero-tagline" data-testid="hero-tagline">BURGERS FRIES SHAKES</h1>
+          <div className="hero-illustration" data-testid="hero-illustration">
+            <div className="brand-text-graphic">
+              <span className="craft-text">CRAFT</span>
+              <span className="burger-text">BURGER</span>
+            </div>
+            {/* Using a cow emoji as placeholder - in production would use actual illustration */}
+            <div className="cow-illustration">
+              <span role="img" aria-label="cow">🐮</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Right Side - Yellow with CTA */}
+        <div className="hero-right" data-testid="hero-right">
+          <h2 className="hero-headline" data-testid="hero-headline">
+            Crafted To Pure<br/>Perfection
+          </h2>
+          <a href="#order" className="btn-order-hero" data-testid="btn-order-hero">ORDER NOW</a>
+        </div>
+      </section>
+
+      {/* Welcome Section with Cards */}
       <section 
-        className="hero-section" 
+        className="welcome-section" 
         style={{
           backgroundImage: 'url(https://s3.eu-west-2.amazonaws.com/prod-cloudfiles-private.com/private/13de6bf9f48e60e2d6ca00341c05d31b/extra_info/1644435627phpw87wI9.jpg)'
         }}
-        data-testid="hero-section"
+        data-testid="welcome-section"
       >
         <div className="dark-overlay"></div>
         <div className="container">
-          <div className="hero-header" data-testid="hero-header">
-            <h6 className="hero-subtitle" data-testid="hero-subtitle">Welcome to</h6>
-            <h3 className="hero-title" data-testid="hero-title">Craft Burger</h3>
+          <div className="welcome-header" data-testid="welcome-header">
+            <h6 className="welcome-subtitle" data-testid="welcome-subtitle">Welcome to</h6>
+            <h3 className="welcome-title" data-testid="welcome-title">Craft Burger</h3>
           </div>
           
           <div className="icon-boxes-row">
