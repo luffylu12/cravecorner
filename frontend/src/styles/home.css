@@ -159,18 +159,7 @@
   font-size: 80px;
   margin-bottom: 20px;
   display: block;
-}
-
-.bg-pink i {
-  color: #ed515b;
-}
-
-.bg-yellow i {
-  color: #fff302;
-}
-
-.bg-blue i {
-  color: #7cd2ee;
+  color: #fff;
 }
 
 .icon-box-overlay h4 {
